@@ -1,0 +1,20 @@
+{
+  "0": {
+    "title": "Exhibit #01: Campus Hall",
+    "subtitle": "MSA Demo Marker (ID 0)",
+    "facts": [
+      "Starting point of the campus exhibit tour.",
+      "Card is anchored with solvePnP, no neural networks.",
+      "Edit data/raw/exhibits.json to change this text."
+    ]
+  },
+  "1": {
+    "title": "Exhibit #02: Pyramids of Giza",
+    "subtitle": "Giza, Egypt (ID 1)",
+    "facts": [
+      "Great Pyramid built for Pharaoh Khufu, c. 2560 BC.",
+      "Original height about 146 m.",
+      "Tallest human-made structure for about 3,800 years."
+    ]
+  }
+}

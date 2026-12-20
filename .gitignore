@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# User inputs and results can be personal or large: keep them out of git.
+data/raw/*
+data/output/*
+data/debug/*
+!data/**/.gitkeep
+# Generated marker and exhibit assets the app needs to run.
+!data/raw/marker_*.png
+!data/raw/checkerboard.png
+!data/raw/exhibits.json
+
+# Local assistant notes
+CLAUDE.md
+.claude/
